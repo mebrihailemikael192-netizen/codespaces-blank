@@ -1,0 +1,35 @@
+body {
+    background-color:#1E3A5F;
+
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+h1 {
+    color:red; 
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+p {
+    color:red; 
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+a {
+
+    color:red;
+    type: button ;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
